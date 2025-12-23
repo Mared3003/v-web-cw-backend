@@ -1,0 +1,3 @@
+"""
+Commands for courses app.
+"""
